@@ -16,7 +16,7 @@ jobs:
       - name: Import the initial project archive
         if: hashFiles('LUNMAX.zip') != ''
         run: |
-          echo '3e46ed4b34d184e1f4b39e18c230d815805c1ce0cc1cfa1604a84b707d51e93a  LUNMAX.zip' | sha256sum -c -
+          echo 'd9208a1a1946066988bcef35cda5baf2c99ecc0e4e26e5ccb9f779e9fe8d8be9  LUNMAX.zip' | sha256sum -c -
           unzip -q LUNMAX.zip
           git rm LUNMAX.zip
           git add -A
